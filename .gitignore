@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tgz
+
+# Environment (keep .env.example committed)
+.env
+.env.*
+!.env.example
+
+# Logs, caches and reports
+*.log
+coverage/
+*.tsbuildinfo
+
+# Editors and OS
+.idea/
+.DS_Store
+Thumbs.db

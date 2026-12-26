@@ -1,0 +1,28 @@
+{
+  "name": "loans-review-2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A TypeScript project",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node --enable-source-maps dist/index.js",
+    "check": "npm run type-check && npm run lint && npm run format:check",
+    "type-check": "tsc",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
