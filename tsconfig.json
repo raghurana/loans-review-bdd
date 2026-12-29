@@ -1,28 +1,11 @@
 {
+  "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    /* Language and environment */
-    "target": "ES2023",
-    "lib": ["ES2023"],
+    "noEmit": true,
     "types": ["node"],
-
-    /* Modules: Node.js runs both the sources and the build as they are */
-    "module": "NodeNext",
-    "moduleDetection": "force",
-    "rewriteRelativeImportExtensions": true,
-    "verbatimModuleSyntax": true,
-    "erasableSyntaxOnly": true,
     "resolveJsonModule": true,
-
-    /* Type checking */
-    "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "noImplicitReturns": true,
-    "noFallthroughCasesInSwitch": true,
-    "noUncheckedIndexedAccess": true,
-    "exactOptionalPropertyTypes": true,
-    "skipLibCheck": true,
-    "noEmit": true
+    "customConditions": ["development"]
   },
-  "include": ["src", "test"]
+  "include": ["apps/*/src", "apps/*/tests", "libs/*/src", "libs/*/tests"],
+  "exclude": ["apps/web"]
 }

@@ -1,0 +1,7 @@
+[
+  { "reference": "M-104", "status": "Pending", "applicant": "Jo Patel", "amount": 400 },
+  { "reference": "Z-103", "status": "Pending", "applicant": "Sam Lee", "amount": 18000 },
+  { "reference": "C-218", "status": "Pending", "applicant": "Sam Lee", "amount": 7500 },
+  { "reference": "B-102", "status": "Approved", "applicant": "Lee Chen", "amount": 3000 },
+  { "reference": "A-105", "status": "Pending", "applicant": "Alex Chen", "amount": 500 }
+]

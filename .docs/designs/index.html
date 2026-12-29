@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loan review · Design walkthrough</title>
+  <style>
+    body {
+      margin: 0;
+      background: #eff9ff;
+      color: #142f45;
+      font:
+        16px Inter,
+        Arial,
+        sans-serif;
+    }
+    main {
+      max-width: 1280px;
+      margin: auto;
+    }
+    section {
+      display: none;
+      position: relative;
+    }
+    section:target,
+    main:not(:has(:target)) #pending {
+      display: block;
+    }
+    img {
+      display: block;
+      width: 100%;
+    }
+    a {
+      color: inherit;
+      text-underline-offset: 4px;
+    }
+    section a {
+      position: absolute;
+      border-radius: 10px;
+    }
+    section a:is(:hover, :focus-visible) {
+      outline: 3px solid #142f45;
+    }
+    .back {
+      left: 9%;
+      top: 14%;
+      width: 17%;
+      height: 6%;
+    }
+    .approve,
+    .reject {
+      top: 67%;
+      width: 40%;
+      height: 10%;
+    }
+    .approve {
+      left: 9.3%;
+    }
+    .reject {
+      left: 50.8%;
+    }
+    .confirm {
+      left: 72.5%;
+      top: 85.5%;
+      width: 18.1%;
+      height: 7%;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 24px;
+      justify-content: center;
+    }
+  </style>
+  <main>
+    <section id="pending">
+      <img src="01-pending.svg" alt="Four pending applications. Select M-104 to review Jo Patel’s request." />
+      <a href="#details" aria-label="Review M-104" style="left: 9.4%; top: 64.25%; width: 81.2%; height: 11.5%"></a>
+    </section>
+    <section id="details">
+      <img src="02-details.svg" alt="M-104 · Jo Patel · $400 AUD. Choose a decision." />
+      <a class="back" href="#pending" aria-label="Pending applications"></a>
+      <a class="approve" href="#approve" aria-label="Approve application"></a>
+      <a class="reject" href="#reject" aria-label="Reject application"></a>
+    </section>
+    <section id="approve">
+      <img src="03-approve.svg" alt="M-104 · Approve Jo Patel’s request for $400 AUD?" />
+      <a class="back" href="#pending" aria-label="Pending applications"></a>
+      <a class="reject" href="#reject" aria-label="Change to rejection"></a>
+      <a class="confirm" href="#approved" aria-label="Confirm approval"></a>
+    </section>
+    <section id="reject">
+      <img src="03-reject.svg" alt="M-104 · Reject Jo Patel’s request for $400 AUD?" />
+      <a class="back" href="#pending" aria-label="Pending applications"></a>
+      <a class="approve" href="#approve" aria-label="Change to approval"></a>
+      <a class="confirm" href="#rejected" aria-label="Confirm rejection"></a>
+    </section>
+    <section id="approved"><img src="04-approved.svg" alt="M-104 approved. Three pending applications remain." /></section>
+    <section id="rejected"><img src="04-rejected.svg" alt="M-104 rejected. Three pending applications remain." /></section>
+    <section id="empty"><img src="05-empty.svg" alt="No pending applications." /></section>
+    <nav aria-label="Design walkthrough">
+      <strong>Walkthrough</strong>
+      <a href="#pending">Restart</a>
+      <a href="#details">Review M-104</a>
+      <a href="#empty">View empty list</a>
+    </nav>
+  </main>
+</html>

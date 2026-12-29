@@ -1,0 +1,83 @@
+.decision {
+  border: none;
+  padding: 0;
+  margin: 44px 0 46px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.decision legend {
+  padding: 0 0 25px;
+  font-size: 26px;
+  font-weight: 700;
+}
+.decision label {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-height: 76px;
+  padding: 12px 24px;
+  font-size: 18px;
+  font-weight: 600;
+  border: var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+}
+.decision label:hover,
+.decision label:has(:checked) {
+  background: #eff9ff;
+  border-color: var(--ink);
+}
+.decision input {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  margin: 0;
+  accent-color: var(--ink);
+}
+.confirm {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-top: var(--border);
+  padding-top: 24px;
+  justify-content: space-between;
+  color: var(--muted);
+}
+.confirm button {
+  background: var(--yellow);
+  border-radius: 12px;
+  min-width: 232px;
+  height: 56px;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 600;
+}
+.confirm button:disabled {
+  background: #edf3f6;
+  color: var(--muted);
+}
+.confirm button:enabled:hover {
+  background: #ffcb00;
+}
+@media (max-width: 760px) {
+  .decision {
+    grid-template-columns: 1fr;
+    padding: 0;
+    gap: 12px;
+    margin: 24px 0;
+  }
+  .decision legend {
+    padding-bottom: 14px;
+    font-size: 22px;
+  }
+  .decision label {
+    min-height: 58px;
+    font-size: 16px;
+    padding-inline: 16px;
+  }
+  .confirm {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

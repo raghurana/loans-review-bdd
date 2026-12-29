@@ -1,0 +1,19 @@
+.empty {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-height: 390px;
+  text-align: center;
+  padding: 20px;
+  background: white;
+  border: var(--border);
+  border-radius: 18px;
+}
+.empty h2 {
+  font-size: 28px;
+  margin: 32px 0 16px;
+}
+.empty p {
+  color: var(--muted);
+  font-size: 18px;
+}

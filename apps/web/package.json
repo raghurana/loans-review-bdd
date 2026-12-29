@@ -1,0 +1,25 @@
+{
+  "name": "@loans/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.0",
+    "@loans/core": "0.1.0",
+    "next": "^16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "try-catch-util": "^1.0.10",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  }
+}

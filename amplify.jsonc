@@ -1,0 +1,21 @@
+{
+  "name": "loans-review-bdd",
+  "env": {
+    "production": {},
+    "preview": {},
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build -w @loans/core && cd apps/web && npx --yes @aws-amplifygen3/adapter-nextjs@1.1.1 build",
+    "output_directory": "apps/web/.amplify",
+  },
+  "backend": {
+    "auth": {
+      "appName": "loans-review-bdd",
+      "emailAndPassword": {
+        "enabled": true,
+        "requireEmailVerification": true,
+      },
+    },
+  },
+}

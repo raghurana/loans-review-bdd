@@ -1,0 +1,50 @@
+.card {
+  display: grid;
+  gap: 24px;
+  width: min(100%, 460px);
+  padding: clamp(22px, 4vw, 36px);
+  background: white;
+  border: var(--border);
+  border-radius: 20px;
+  box-shadow: 0 8px 24px #142f450d;
+  line-height: 1.5;
+}
+.card label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+.card input {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+  font-weight: 400;
+  color: var(--ink);
+  border: 1px solid #829bac;
+  border-radius: 10px;
+}
+.card small,
+.card p {
+  font-weight: 400;
+  color: var(--muted);
+}
+.card button {
+  padding: 14px;
+  background: var(--yellow);
+  font-weight: 700;
+  border-radius: 28px;
+}
+.card button:hover {
+  background: #ffcf16;
+}
+.card button:disabled {
+  opacity: 0.65;
+}
+.card a {
+  color: var(--ink);
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+.card [role='alert'] {
+  color: #a12222;
+}

@@ -3,6 +3,8 @@ node_modules/
 
 # Build output
 dist/
+.next/
+next-env.d.ts
 *.tgz
 
 # Environment (keep .env.example committed)
@@ -19,3 +21,6 @@ coverage/
 .idea/
 .DS_Store
 Thumbs.db
+
+.secrets/
+/amplify.local.json

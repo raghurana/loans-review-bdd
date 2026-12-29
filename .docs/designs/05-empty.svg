@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title">
+<title id="title">No pending applications</title>
+<g id="masthead">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#FFFFFF" stroke="none"/>
+<rect x="120" y="22" width="36" height="36" rx="10" fill="#FFDA47" stroke="none"/>
+<path d="M129 40l6 6 12-13" fill="none" stroke="#142F45" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="168" y="48" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0" fill="#142F45">Loan review</text>
+<text x="1107" y="46" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="end" letter-spacing="0" fill="#496579">Loan reviewer</text>
+<circle cx="1141" cy="40" r="19" fill="#BDE8FF"/><text x="1141" y="45" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#142F45">LR</text>
+</g>
+<g id="sky">
+<rect x="0" y="80" width="1280" height="244" rx="0" fill="#BDE8FF" stroke="none"/>
+<circle cx="1022" cy="209" r="92" fill="#FFDA47"/>
+<path fill="#FFFFFF" d="M1061 219a20 20 0 0 1 21-19 32 32 0 0 1 63 3 16 16 0 0 1 19 16Z M751 158a12 12 0 0 1 13-11 21 21 0 0 1 41 2 10 10 0 0 1 12 9Z"/>
+<path d="M678 241C778 243 828 161 854 195S789 252 811 215Q826 187 937 181" stroke="#142F45" stroke-width="2" stroke-dasharray="5 7" stroke-linecap="round" fill="none"/>
+<g id="paper-plane" stroke="#142F45" stroke-width="2.5" stroke-linejoin="round">
+<path fill="#FFFFFF" d="M904 164L1052 124 989 225 956 190 936 211 937 179Z"/>
+<path fill="#BDE8FF" d="M937 179L1052 124 956 190 936 211Z"/>
+<path fill="#142F45" d="M956 190L936 211 946 180Z"/>
+</g></g>
+<text x="120" y="169" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="700" text-anchor="start" letter-spacing="-1.2" fill="#142F45">Pending applications</text>
+<text x="122" y="212" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" fill="#142F45">0 applications awaiting review</text>
+<rect x="120" y="266" width="1040" height="390" rx="18" fill="#FFFFFF" stroke="#D5E5ED"/>
+<circle cx="640" cy="409" r="48" fill="#BDE8FF"/>
+<rect x="617" y="377" width="46" height="62" rx="6" fill="#FFFFFF" stroke="#142F45"/>
+<path d="M628 392h24m-24 10h14" fill="none" stroke="#142F45" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="660" cy="428" r="20" fill="#FFDA47"/><path d="M651 428l6 6 12-13" fill="none" stroke="#142F45" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="640" y="516" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#142F45">No pending applications</text>
+<text x="640" y="556" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#496579">Every application has a decision.</text>
+</svg>

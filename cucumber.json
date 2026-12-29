@@ -1,0 +1,1 @@
+{ "default": { "paths": [".docs/features/**/*.feature"], "import": ["tsx", "libs/core/tests/acceptance/**/*.ts"] } }

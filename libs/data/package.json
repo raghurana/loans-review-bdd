@@ -1,0 +1,8 @@
+{
+  "name": "@loans/data",
+  "version": "0.1.0",
+  "private": true,
+  "exports": {
+    "./applications.sample.json": "./applications.sample.json"
+  }
+}

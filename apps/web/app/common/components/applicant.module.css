@@ -1,0 +1,36 @@
+.applicant {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-weight: 400;
+}
+.initials {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: var(--blue);
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+.detail {
+  font-size: 32px;
+  font-weight: 700;
+  gap: 16px;
+}
+.detail .initials {
+  width: 50px;
+  height: 50px;
+  font-size: 17px;
+  font-weight: 700;
+}
+@media (max-width: 760px) {
+  .applicant:not(.detail) .initials {
+    display: none;
+  }
+  .detail {
+    font-size: 26px;
+  }
+}

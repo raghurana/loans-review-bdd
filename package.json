@@ -1,28 +1,74 @@
 {
-  "name": "loans-review-2",
+  "name": "loans-review-bdd",
   "version": "0.1.0",
   "private": true,
-  "description": "A TypeScript project",
+  "description": "Loan review web app, CLI and reusable loan review use cases",
+  "workspaces": [
+    "apps/*",
+    "libs/*"
+  ],
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "tsc -p tsconfig.build.json",
-    "start": "node --enable-source-maps dist/index.js",
+    "test": "npm run test:acceptance && npm run test:unit",
+    "pretest:acceptance": "npm run build -w @loans/core",
+    "test:acceptance": "cucumber-js",
+    "test:unit": "jest",
+    "dev": "npm run dev:web",
+    "dev:amplify": "env -u AWS_ENDPOINT_URL -u AWS_SHARED_CREDENTIALS_FILE -u AWS_CONFIG_FILE -u AWS_EC2_METADATA_DISABLED -u AWS_REGION -u AWS_DEFAULT_REGION -u NODE_EXTRA_CA_CERTS AWS_CA_BUNDLE=/etc/ssl/cert.pem aws amplifygen3 local run",
+    "predev:amplify": "aws amplifygen3 local backend seed",
+    "dev:cli": "tsx --conditions=development apps/cli/src/index.ts",
+    "dev:web": "npm run dev -w @loans/web",
+    "start:web": "npm run start -w @loans/web",
+    "build": "npm run build -w @loans/core && npm run build -w @loans/cli && npm run build -w @loans/web",
+    "start": "node --enable-source-maps apps/cli/dist/index.js",
     "check": "npm run type-check && npm run lint && npm run format:check",
-    "type-check": "tsc",
+    "type-check": "tsc && npm run type-check -w @loans/web",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "format": "oxfmt",
     "format:check": "oxfmt --check"
   },
+  "dependencies": {
+    "@aws-amplifygen3/auth-js": "^1.0.0",
+    "@aws-amplifygen3/backend-client-js": "^1.0.0",
+    "@aws-amplifygen3/db-js": "^1.0.0",
+    "@aws-amplifygen3/postgrest-js": "^1.0.0"
+  },
   "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@jest/globals": "30.5.2",
+    "@swc/core": "^1.16.32",
+    "@swc/jest": "^0.2.39",
     "@types/node": "^22.20.7",
+    "jest": "30.5.2",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2"
   },
+  "overrides": {
+    "better-auth": "1.7.32",
+    "glob": "14.0.9",
+    "minimatch": "11.0.30",
+    "semver": "7.8.6"
+  },
+  "jest": {
+    "roots": [
+      "<rootDir>/libs/core/tests/unit",
+      "<rootDir>/apps/cli/tests/unit",
+      "<rootDir>/apps/web/tests/unit"
+    ],
+    "transform": {
+      "^.+\\.ts$": "@swc/jest"
+    }
+  },
   "engines": {
     "node": ">=22.18.0"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true,
+    "@swc/core@1.16.32": true,
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true
   }
 }
